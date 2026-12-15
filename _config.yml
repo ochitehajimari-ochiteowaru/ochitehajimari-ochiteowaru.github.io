@@ -7,7 +7,7 @@ url: "https://ochitehajimari-ochiteowaru.github.io"
 include: [css, javascript, font, image]
 
 # お問い合わせフォームの送信先（GASウェブアプリの /exec URL）
-contact_form_endpoint: ""
+contact_form_endpoint: "https://script.google.com/macros/s/AKfycbzX8lJVmXsSp92SSVDKr6gSVqnfLEFTvkM_Zb6SkoBLDauJxQE5Rhm8OE7LpFLcwY3k/exec"
 
 # Jekyllのビルド対象から除外する設定
 exclude:

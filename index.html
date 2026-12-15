@@ -1,8 +1,6 @@
 ---
 layout: home
 title: ホーム | おちてはじまり、おちておわる。
-css_path:
-  - css/contact.css
 ---
 
 <header>
@@ -134,7 +132,7 @@ css_path:
     </dev>
     <div class="btn-container">
       <button id="open-news-btn" class="btn">NEWS</button>
-      <button id="open-form-btn" class="btn pc-contact">お問い合わせ</button>
+      <a class="btn" href="{{ '/contact' | relative_url }}">お問い合わせ</a>
     </div>
     <div class="btn-container">
       <a class="btn" href="{{ baceurl }}/guideline" rel="noopener">Guideline</a>
@@ -254,17 +252,4 @@ css_path:
     </div>
   </div>
 
-  <div id="contact-form_modal-overlay" class="modal-overlay">
-    <div class="modal-content is-form">
-      <div class="modal-header">
-        <a class="top_a" href="{{ '/contact' | relative_url }}" rel="noopener">
-          <h3>CONTACT / お問い合わせ</h3>
-        </a>
-        <button id="close-form-btn" class="close-btn"></button>
-      </div>
-      <div class="modal-body">
-        {% include contact-form.html %}
-      </div>
-    </div>
-  </div>
 </main>

@@ -126,22 +126,16 @@ docElement.addEventListener("click", (e) => {
 // ============================================
 /** チーム紹介の開くボタン */
 const teamOpenBtn = document.getElementById("open-window-btn");
-/** フォームの開くボタン */
-const formOpenBtn = document.getElementById("open-form-btn");
 /** ニュースの開くボタン */
 const newsOpenBtn = document.getElementById("open-news-btn");
 /** チーム紹介の閉じるボタン */
 const teamCloseBtn = document.getElementById("close-window-btn");
-/** フォームの閉じるボタン */
-const formCloseBtn = document.getElementById("close-form-btn");
 /** ニュースの閉じるボタン */
 const newsCloseBtn = document.getElementById("close-news-btn");
 /** チーム紹介のモーダル要素 */
 const teamModal = document.getElementById("TEAM_modal-overlay");
 /** ニュースのモーダル要素 */
 const newsModal = document.getElementById("news_modal-overlay");
-/** フォームのモーダル要素 */
-const formModal = document.getElementById("contact-form_modal-overlay");
 
 const toggleScrollLock = (shouldLock) => {
   document.documentElement.classList.toggle("modal-open", shouldLock);
@@ -185,11 +179,6 @@ if (teamOpenBtn && teamModal) {
   teamOpenBtn.addEventListener("click", () => openModal(teamModal));
 }
 
-// フォームのモーダルを開く処理
-if (formOpenBtn && formModal) {
-  formOpenBtn.addEventListener("click", () => openModal(formModal));
-}
-
 // ニュースのモーダルを開く処理
 if (newsOpenBtn && newsModal) {
   newsOpenBtn.addEventListener("click", () => openModal(newsModal));
@@ -198,11 +187,6 @@ if (newsOpenBtn && newsModal) {
 // チーム紹介のモーダルを閉じる処理
 if (teamCloseBtn && teamModal) {
   teamCloseBtn.addEventListener("click", () => closeModal(teamModal));
-}
-
-// フォームのモーダルを閉じる処理
-if (formCloseBtn && formModal) {
-  formCloseBtn.addEventListener("click", () => closeModal(formModal));
 }
 
 // ニュースのモーダルを閉じる処理
@@ -215,15 +199,6 @@ if (teamModal) {
   teamModal.addEventListener("click", (e) => {
     if (e.target === teamModal) {
       closeModal(teamModal);
-    }
-  });
-}
-
-// フォームの背景クリック時の処理
-if (formModal) {
-  formModal.addEventListener("click", (e) => {
-    if (e.target === formModal) {
-      closeModal(formModal);
     }
   });
 }

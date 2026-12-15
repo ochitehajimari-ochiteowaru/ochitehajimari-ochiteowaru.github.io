@@ -141,7 +141,7 @@ const teamModal = document.getElementById("TEAM_modal-overlay");
 /** ニュースのモーダル要素 */
 const newsModal = document.getElementById("news_modal-overlay");
 /** フォームのモーダル要素 */
-const formModal = document.getElementById("GoogleForm_modal-overlay");
+const formModal = document.getElementById("contact-form_modal-overlay");
 
 const toggleScrollLock = (shouldLock) => {
   document.documentElement.classList.toggle("modal-open", shouldLock);

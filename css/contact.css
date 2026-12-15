@@ -1,0 +1,140 @@
+.contact-form {
+    max-width: 640px;
+    margin: 1rem auto 2rem;
+    text-align: left;
+}
+
+.contact-consent {
+    margin-bottom: 1.5rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--color-second);
+    border-radius: 4px;
+}
+
+.contact-consent ul {
+    padding-left: 1.25rem;
+}
+
+.contact-consent-check {
+    display: block;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.contact-field {
+    margin: 0 0 1.25rem;
+    padding: 0;
+    border: none;
+}
+
+.contact-field > label,
+.contact-field legend {
+    display: block;
+    margin-bottom: 0.4rem;
+    padding: 0;
+    font-weight: 700;
+}
+
+.contact-required {
+    display: inline-block;
+    margin-left: 0.4rem;
+    padding: 0.1rem 0.45rem;
+    border-radius: 3px;
+    background: var(--color-important);
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+.contact-radio {
+    display: block;
+    margin: 0.35rem 0;
+    cursor: pointer;
+}
+
+.contact-other {
+    margin: 0.5rem 0 0 1.5rem;
+}
+
+.contact-other label {
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.contact-field input[type="text"],
+.contact-field input[type="email"],
+.contact-field input[type="url"],
+.contact-field input[type="date"],
+.contact-field textarea,
+.contact-other input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #bdbdbd;
+    border-radius: 4px;
+    background: #FFFFFF;
+    color: var(--color-text);
+    font: inherit;
+}
+
+.contact-field textarea {
+    resize: vertical;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus,
+.contact-other input:focus {
+    border-color: var(--color-main);
+    outline: 2px solid var(--color-second);
+    outline-offset: 1px;
+}
+
+.contact-note {
+    margin: 0.4rem 0 0;
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+.contact-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.contact-status {
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    background: #FFFFFF;
+}
+
+.contact-status.is-success {
+    color: #245c24;
+}
+
+.contact-status.is-error {
+    color: #8a2323;
+}
+
+.contact-submit {
+    padding: 0.7rem 2rem;
+    border: 2px solid var(--color-second);
+    border-radius: 4px;
+    background: var(--color-main);
+    color: #FFFFFF;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.contact-submit:hover:not(:disabled) {
+    background: var(--color-second);
+    color: var(--color-text);
+}
+
+.contact-submit:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}

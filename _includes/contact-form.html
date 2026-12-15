@@ -1,0 +1,94 @@
+<form class="contact-form" id="contact-form" data-endpoint="{{ site.contact_form_endpoint }}" method="post">
+  <div class="contact-consent">
+    <p>『おちてはじまり、おちておわる。』のお買い上げ、ご利用をいただきまして誠にありがとうございます。以下の内容をご確認いただき、同意を選択してください。</p>
+    <ul>
+      <li>こちらに頂戴いたしました内容は、制作者一同で共有いたします。</li>
+      <li>個人的な質問やゲーム攻略方法等についての質問、作品へのアイデアなどは、トラブル防止のためお控えください。</li>
+      <li>全てのご連絡にお返事を約束するものではありません。ご了承ください。</li>
+      <li>7日以内を目安に「ochitehajimari.ochiteowaru@gmail.com」からお返事いたします。</li>
+      <li>返信がない際は、迷惑メールフォルダをご確認ください。それでもメールが届いていない場合は、大変お手数ですが再度お問い合わせをお願いいたします。</li>
+      <li>「必須」と付されていない項目は、お答えいただかなくてもかまいません。</li>
+      <li>このフォームでご自身で入力された情報以外の事柄については全て匿名となります。ログインされているGoogleアカウントのメールアドレス等を自動で、または勝手に取得することもございません。</li>
+    </ul>
+    <label class="contact-consent-check" for="contact-consent">
+      <input id="contact-consent" name="consent" type="checkbox" value="同意した" required>
+      同意した <span class="contact-required">必須</span>
+    </label>
+  </div>
+
+  <fieldset class="contact-field">
+    <legend>以下の当てはまるお問い合わせ内容を選択してください</legend>
+    <label class="contact-radio"><input type="radio" name="type" value="ゲームについてのお問い合わせ"> ゲームについてのお問い合わせ</label>
+    <label class="contact-radio"><input type="radio" name="type" value="バグについてのご報告"> バグについてのご報告</label>
+    <label class="contact-radio"><input type="radio" name="type" value="タイトルロゴについてのお問い合わせ"> タイトルロゴについてのお問い合わせ</label>
+    <label class="contact-radio"><input type="radio" name="type" value="法人様からのお問い合わせ"> 法人様からのお問い合わせ</label>
+    <label class="contact-radio"><input type="radio" name="type" value="その他"> その他</label>
+    <div class="contact-other" id="contact-other-field" hidden>
+      <label for="contact-type-other">その他の回答</label>
+      <input id="contact-type-other" name="typeOther" type="text" maxlength="100">
+    </div>
+  </fieldset>
+
+  <div class="contact-field">
+    <label for="contact-email">メールアドレス <span class="contact-required" id="contact-email-required" hidden>必須</span></label>
+    <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254">
+    <p class="contact-note">こちらにご入力頂いたメールアドレスに回答を送信いたします。回答が不要な方は入力なしで構いません。</p>
+  </div>
+
+  <div id="contact-corporate-fields" hidden>
+    <div class="contact-field">
+      <label for="contact-company">法人名 <span class="contact-required">必須</span></label>
+      <input id="contact-company" name="company" type="text" autocomplete="organization" maxlength="200">
+    </div>
+    <div class="contact-field">
+      <label for="contact-department">ご担当部署名 <span class="contact-required">必須</span></label>
+      <input id="contact-department" name="department" type="text" maxlength="200">
+    </div>
+    <div class="contact-field">
+      <label for="contact-person">ご担当者名 <span class="contact-required">必須</span></label>
+      <input id="contact-person" name="contactPerson" type="text" autocomplete="name" maxlength="100">
+    </div>
+  </div>
+
+  <div class="contact-field" id="contact-message-field">
+    <label for="contact-message">お問い合わせ内容 <span class="contact-required">必須</span></label>
+    <textarea id="contact-message" name="message" rows="8" maxlength="5000" required></textarea>
+  </div>
+
+  <div id="contact-bug-fields" hidden>
+    <div class="contact-field">
+      <label for="contact-bug-content">バグの内容 <span class="contact-required">必須</span></label>
+      <textarea id="contact-bug-content" name="bugContent" rows="8" maxlength="5000"></textarea>
+      <p class="contact-note">具体的なバグの内容をご回答ください。再現手順やMAP位置、どの問題をクリアしているか等があれば嬉しいです。</p>
+    </div>
+    <div class="contact-field">
+      <label for="contact-device">お使いの端末についてのご質問 <span class="contact-required">必須</span></label>
+      <textarea id="contact-device" name="device" rows="5" maxlength="2000">・OS：
+・CPU：
+・GPU：
+・メモリ量：</textarea>
+      <p class="contact-note">バグの際ご使用だった端末についてお教えください。教えたくないものについては、無回答でも構いません。</p>
+    </div>
+    <div class="contact-field">
+      <label for="contact-attachment-link">画像や映像がございましたらギガファイル便やGoogleDriveの共有リンク等をこちらにご入力ください。</label>
+      <input id="contact-attachment-link" name="attachmentLink" type="url" maxlength="1000" placeholder="https://">
+    </div>
+  </div>
+
+  <div class="contact-field" id="contact-deadline-field" hidden>
+    <label for="contact-deadline">回答期限</label>
+    <input id="contact-deadline" name="deadline" type="date">
+    <p class="contact-note">こちらからの回答が必要なもので、期限があればお教えください。</p>
+  </div>
+
+  <div class="contact-honeypot" aria-hidden="true">
+    <label for="contact-website">ウェブサイト</label>
+    <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+  <p class="contact-status" id="contact-status" role="status" aria-live="polite" hidden></p>
+  <button class="contact-submit" id="contact-submit" type="submit">送信する</button>
+</form>
+<noscript>
+  <p>フォームの送信にはJavaScriptが必要です。JavaScriptを有効にしてください。</p>
+</noscript>
+<script src="{{ '/javascript/contact-form.js' | relative_url }}" defer></script>

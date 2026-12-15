@@ -132,7 +132,7 @@ title: ホーム | おちてはじまり、おちておわる。
     </dev>
     <div class="btn-container">
       <button id="open-news-btn" class="btn">NEWS</button>
-      <button id="open-form-btn" class="btn pc-contact">お問い合わせ</button>
+      <a class="btn" href="{{ '/contact' | relative_url }}">お問い合わせ</a>
     </div>
     <div class="btn-container">
       <a class="btn" href="{{ baceurl }}/guideline" rel="noopener">Guideline</a>
@@ -252,17 +252,4 @@ title: ホーム | おちてはじまり、おちておわる。
     </div>
   </div>
 
-  <div id="GoogleForm_modal-overlay" class="modal-overlay">
-    <div class="modal-content is-form">
-      <div class="modal-header">
-        <a class="top_a" href="https://docs.google.com/forms/d/e/1FAIpQLSesQJ8KSZpsmqwzS-uo4TAN7AaQ5MZN1jCUERwZKupkqrmj6A/viewform?usp=publish-editor" target="_blank" rel="noopener">
-          <h3>CONTACT / お問い合わせ</h3>
-        </a>
-        <button id="close-form-btn" class="close-btn"></button>
-      </div>
-      <div class="modal-body">
-        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSesQJ8KSZpsmqwzS-uo4TAN7AaQ5MZN1jCUERwZKupkqrmj6A/viewform?embedded=true">読み込んでいます…</iframe>
-      </div>
-    </div>
-  </div>
 </main>

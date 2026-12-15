@@ -124,7 +124,7 @@
 
 .contact-submit {
     padding: 0.7rem 2rem;
-    border: 2px solid var(--color-second);
+    border: none;
     border-radius: 4px;
     background: var(--color-main);
     color: #FFFFFF;

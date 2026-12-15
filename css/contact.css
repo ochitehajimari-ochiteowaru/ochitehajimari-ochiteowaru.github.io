@@ -4,6 +4,10 @@
     text-align: left;
 }
 
+.contact-form [hidden] {
+    display: none !important;
+}
+
 .contact-consent {
     margin-bottom: 1.5rem;
     padding: 1rem 1.25rem;

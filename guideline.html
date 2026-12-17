@@ -2,8 +2,10 @@
 layout: default
 title: ガイドライン | おちてはじまり、おちておわる。
 create-date: 2026-06-20
-update-date: 2026-06-20
+update-date: 2026-12-16
 page-title: GUIDELINE
+css_path:
+  - css/guideline.css
 breadcrumbs:
 - { name: "ホーム", url: "/", icon: "home" }
 - { name: "ガイドライン", url: null, icon: "paper" }
@@ -82,28 +84,282 @@ breadcrumbs:
             </li>
         </ol>
         <h3 class="normal_title">タイトルロゴガイドライン</h3>
-        禁止事項
-        <ol class="first">
-            <li>色の変更（白黒印刷等カラーでの表現に制限がある場合を除く）</li>
-            <li>分割</li>
-            <li>縁取り</li>
-            <li>影付け</li>
-            <li>一部を欠けさせること</li>
-            <li>タイトルロゴの上にレイヤーを配し、一部を隠すこと</li>
-            <li>タイトルロゴの一部を画面外にはみ出させること</li>
-            <li>特殊効果の適用</li>
-            <li>縦横比を維持せず変形すること</li>
-            <li>グラデーションの適用</li>
-            <li>回転・反転すること</li>
-            <li>法令、規則に違反しているサイトやサービスで使用すること</li>
-            <li>公序良俗に反するサイトで使用すること</li>
-            <li>他の商品名、サービス名、商標、ロゴ、または会社名の一部として使用すること</li>
-        </ol>
-        <br>
-        <a class="btn" href="{{ baceurl }}/download/logo.zip" download="おちてはじまり、おちておわる。_タイトルロゴ.zip">
-            タイトルロゴをダウンロード
-            <span class="AweSomeFont-Free download-icon"></span>
-        </a>
+        <div class="logo-guide">
+            <p>タイトルロゴは、星・文字・羽根・雲・波の装飾・きらめきを含む全体で1つのロゴです。
+                要素同士の間隔と大きさの比は配布ファイルのまま使用し、星だけ、文字だけ、装飾だけを切り離して使用しないでください。
+                文字を別の書体で打ち直したり、描き直したりしたものを、タイトルロゴの代わりに使用することもできません。</p>
+
+            <figure class="logo-guide-figure">
+                <div class="logo-guide-panels logo-guide-panels--2">
+                    <div class="logo-guide-panel logo-guide-panel--dark">
+                        <picture>
+                            <source srcset="{{ '/download/logo/logo.webp' | relative_url }}" type="image/webp">
+                            <img src="{{ '/download/logo/logo.png' | relative_url }}"
+                                alt="『おちてはじまり、おちておわる。』タイトルロゴ" width="565" height="415">
+                        </picture>
+                        <span>濃色背景（基本）</span>
+                    </div>
+                    <div class="logo-guide-panel logo-guide-panel--white">
+                        <picture>
+                            <source srcset="{{ '/download/logo/logo.webp' | relative_url }}" type="image/webp">
+                            <img src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        </picture>
+                        <span>白背景（可）</span>
+                    </div>
+                </div>
+                <figcaption>タイトルロゴ。濃色背景が基本で、白背景でも使用できます。</figcaption>
+            </figure>
+
+            <h4>余白（プロテクトエリア）</h4>
+            <p>ロゴの上下左右には、余白 <strong>x</strong> 以上を確保してください。
+                <strong>x ＝ H ÷ 10</strong>（切り上げ）で、<strong>H</strong> はロゴの実寸高さです。
+                実寸は、透明な余白を除いた描画部分（星の先端や装飾の端までを含む範囲）で測ります。
+                サムネイル中央など、ロゴを主役として置く場合は <strong>2x</strong> 以上を推奨します。</p>
+
+            <figure class="logo-guide-figure">
+                <div class="logo-guide-protect">
+                    <span class="logo-guide-protect-x logo-guide-protect-x--top" aria-hidden="true">x</span>
+                    <span class="logo-guide-protect-x logo-guide-protect-x--left" aria-hidden="true">x</span>
+                    <span class="logo-guide-protect-x logo-guide-protect-x--right" aria-hidden="true">x</span>
+                    <span class="logo-guide-protect-x logo-guide-protect-x--bottom" aria-hidden="true">x</span>
+                    <div class="logo-guide-protect-inner">
+                        <picture>
+                            <source srcset="{{ '/download/logo/logo.webp' | relative_url }}" type="image/webp">
+                            <img src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        </picture>
+                    </div>
+                </div>
+                <figcaption>プロテクトエリア。淡い青の帯が x で、破線の内側には文字・図形・他のロゴなどを置かないでください。</figcaption>
+            </figure>
+
+            <div class="logo-guide-table-wrap">
+                <table class="logo-guide-table">
+                    <thead>
+                        <tr>
+                            <th>ロゴの実寸幅</th>
+                            <th>実寸高さ H</th>
+                            <th>余白 x</th>
+                            <th>場面の例</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>160px</td>
+                            <td>約118px</td>
+                            <td>12px</td>
+                            <td>デジタル表示の最小</td>
+                        </tr>
+                        <tr>
+                            <td>240px</td>
+                            <td>約176px</td>
+                            <td>18px</td>
+                            <td>サムネイル内の推奨下限</td>
+                        </tr>
+                        <tr>
+                            <td>400px</td>
+                            <td>約294px</td>
+                            <td>30px</td>
+                            <td>サムネイルの主役</td>
+                        </tr>
+                        <tr>
+                            <td>565px</td>
+                            <td>415px</td>
+                            <td>42px</td>
+                            <td>配布素材の原寸</td>
+                        </tr>
+                        <tr>
+                            <td>40mm</td>
+                            <td>約29.4mm</td>
+                            <td>3.0mm</td>
+                            <td>印刷の最小</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <ul class="logo-guide-list">
+                <li>画面・紙面・帯の端からも x 以上離してください。</li>
+                <li>見出し、キャプション、字幕、ボタンは余白の外に置いてください。動画では、媒体側の操作部品や再生時間表示と重なる位置を避けてください。</li>
+                <li>他のロゴと並べる場合は、互いの余白を重ねないでください。</li>
+            </ul>
+
+            <h4>大きさ</h4>
+            <div class="logo-guide-table-wrap">
+                <table class="logo-guide-table">
+                    <thead>
+                        <tr>
+                            <th>用途</th>
+                            <th>最小</th>
+                            <th>推奨</th>
+                            <th>上限</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>デジタル表示</td>
+                            <td>実寸幅160px</td>
+                            <td>実寸幅240px以上</td>
+                            <td>配布素材の原寸565pxまで</td>
+                        </tr>
+                        <tr>
+                            <td>印刷</td>
+                            <td>実寸幅40mm</td>
+                            <td>実寸幅45mm前後</td>
+                            <td>300dpiの目安で幅47mmまで</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>最小サイズを確保できない場所では、ロゴを無理に入れず、タイトルを通常の文字で表記してください。
+                配布素材は565×415pxです。これを超えて拡大すると縁取りや装飾が粗くなるため、原則として拡大しないでください。
+                大きな表示が必要な場合は、<a class="a_blank" href="{{ '/contact' | relative_url }}" rel="noopener">お問い合わせ</a>にご連絡ください。</p>
+
+            <figure class="logo-guide-figure">
+                <div class="logo-guide-size">
+                    <div class="logo-guide-size-item">
+                        <img class="logo-guide-size-img logo-guide-size-img--min"
+                            src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>最小 160px</span>
+                    </div>
+                    <div class="logo-guide-size-item">
+                        <img class="logo-guide-size-img logo-guide-size-img--rec"
+                            src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>推奨 240px以上</span>
+                    </div>
+                    <div class="logo-guide-size-item">
+                        <img class="logo-guide-size-img logo-guide-size-img--max"
+                            src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>原寸 565pxまで</span>
+                    </div>
+                </div>
+                <figcaption>デジタル表示の大きさの目安。表示環境によって実寸は変わるため、数値で判断してください。</figcaption>
+            </figure>
+
+            <h4>背景</h4>
+            <figure class="logo-guide-figure">
+                <div class="logo-guide-panels logo-guide-panels--2">
+                    <div class="logo-guide-panel logo-guide-panel--dark">
+                        <img src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>濃色（基本）</span>
+                    </div>
+                    <div class="logo-guide-panel logo-guide-panel--white">
+                        <img src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>白（可）</span>
+                    </div>
+                    <div class="logo-guide-panel logo-guide-panel--pale">
+                        <img src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>ロゴと同系の淡い青（不可）</span>
+                        <span class="logo-guide-ng" aria-hidden="true">×</span>
+                    </div>
+                    <div class="logo-guide-panel logo-guide-panel--pattern">
+                        <img src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>写真・模様の上へ直接（不可）</span>
+                        <span class="logo-guide-ng" aria-hidden="true">×</span>
+                    </div>
+                </div>
+                <figcaption>背景との組み合わせ。写真や模様の上に置く場合は、暗転や帯で背景を均一にしてから置いてください。</figcaption>
+            </figure>
+            <p>背景とのコントラストが足りないときに、縁取り・影・発光を足して解決しないでください。背景の方を変更してください。</p>
+
+            <h4>配置</h4>
+            <figure class="logo-guide-figure">
+                <div class="logo-guide-thumb logo-guide-thumb--ok">
+                    <img src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                    <div class="logo-guide-thumb-text">
+                        <span>実況プレイ</span>
+                        <span>第1回</span>
+                    </div>
+                    <span class="logo-guide-thumb-label">OK：文字は余白の外、端からも離す</span>
+                </div>
+                <div class="logo-guide-thumb logo-guide-thumb--ng">
+                    <img src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                    <div class="logo-guide-thumb-text">
+                        <span>実況プレイ第1回</span>
+                    </div>
+                    <span class="logo-guide-thumb-label">NG：端に接する／文字が余白に入る</span>
+                    <span class="logo-guide-ng" aria-hidden="true">×</span>
+                </div>
+                <figcaption>サムネイル配置の例。媒体側で切り抜かれる範囲の内側に、余白ごと収めてください。</figcaption>
+            </figure>
+
+            <h4>禁止事項</h4>
+            <figure class="logo-guide-figure">
+                <div class="logo-guide-panels logo-guide-panels--3">
+                    <div class="logo-guide-panel logo-guide-panel--white">
+                        <img class="logo-guide-prohibit logo-guide-prohibit--color"
+                            src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>色の変更</span>
+                        <span class="logo-guide-ng" aria-hidden="true">×</span>
+                    </div>
+                    <div class="logo-guide-panel logo-guide-panel--white">
+                        <img class="logo-guide-prohibit logo-guide-prohibit--stretch"
+                            src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>縦横比を変える</span>
+                        <span class="logo-guide-ng" aria-hidden="true">×</span>
+                    </div>
+                    <div class="logo-guide-panel logo-guide-panel--white">
+                        <img class="logo-guide-prohibit logo-guide-prohibit--rotate"
+                            src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>回転・反転</span>
+                        <span class="logo-guide-ng" aria-hidden="true">×</span>
+                    </div>
+                    <div class="logo-guide-panel logo-guide-panel--white">
+                        <img class="logo-guide-prohibit logo-guide-prohibit--shadow"
+                            src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>影付け・縁取り・発光</span>
+                        <span class="logo-guide-ng" aria-hidden="true">×</span>
+                    </div>
+                    <div class="logo-guide-panel logo-guide-panel--white logo-guide-panel--hide">
+                        <img class="logo-guide-prohibit"
+                            src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span class="logo-guide-hide-bar">文字で隠す</span>
+                        <span>一部を欠く・隠す・はみ出す</span>
+                        <span class="logo-guide-ng" aria-hidden="true">×</span>
+                    </div>
+                    <div class="logo-guide-panel logo-guide-panel--white">
+                        <img class="logo-guide-prohibit logo-guide-prohibit--split"
+                            src="{{ '/download/logo/logo.png' | relative_url }}" alt="" width="565" height="415">
+                        <span>分割・一部だけ使う</span>
+                        <span class="logo-guide-ng" aria-hidden="true">×</span>
+                    </div>
+                </div>
+                <figcaption>禁止例。赤い×印は禁止表示専用です。</figcaption>
+            </figure>
+
+            <ol class="first">
+                <li>色の変更（白黒印刷等カラーでの表現に制限がある場合を除く）</li>
+                <li>分割</li>
+                <li>縁取り</li>
+                <li>影付け</li>
+                <li>一部を欠けさせること</li>
+                <li>タイトルロゴの上にレイヤーを配し、一部を隠すこと</li>
+                <li>タイトルロゴの一部を画面外にはみ出させること</li>
+                <li>特殊効果の適用</li>
+                <li>縦横比を維持せず変形すること</li>
+                <li>グラデーションの適用</li>
+                <li>回転・反転すること</li>
+                <li>法令、規則に違反しているサイトやサービスで使用すること</li>
+                <li>公序良俗に反するサイトで使用すること</li>
+                <li>他の商品名、サービス名、商標、ロゴ、または会社名の一部として使用すること</li>
+                <li>羽根・雲・波の装飾・きらめきを切り落として、星と文字だけにすること</li>
+                <li>文字を打ち直す、描き直すなどして作ったものをタイトルロゴとして使用すること</li>
+                <li>配布素材の原寸（565×415px）を超えて拡大し、粗い状態で使用すること</li>
+                <li>余白（プロテクトエリア）の中に文字、図形、他のロゴ、媒体の表示を入れること</li>
+            </ol>
+
+            <h4>ファイルの取り扱い</h4>
+            <ul class="logo-guide-list">
+                <li>配布ファイルのPNGまたはWebPを、透過を保持したまま使用してください。JPEG形式にはしないでください。</li>
+                <li>縮小は縦横比を固定して行ってください。</li>
+                <li>使用前に、このページのガイドラインと配布素材が更新されていないか確認してください。</li>
+            </ul>
+
+            <br>
+            <a class="btn" href="{{ '/download/logo.zip' | relative_url }}" download="おちてはじまり、おちておわる。_タイトルロゴ.zip">
+                タイトルロゴをダウンロード
+                <span class="AweSomeFont-Free download-icon"></span>
+            </a>
+        </div>
     </li>
     <li>
         <h2 class="normal_title">ガイドラインの変更</h2>
@@ -116,6 +372,7 @@ breadcrumbs:
         <h2 class="normal_title">改　訂</h2>
         <ol class="revision">
             <li>　制定</li>
+            <li>2026年12月16日　タイトルロゴガイドラインに余白・最小サイズ・背景・配置の規定と図を追加</li>
         </ol>
     </li>
 </ol>

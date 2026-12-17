@@ -215,8 +215,6 @@ a {
 #child1 {
     width: 100%;
     max-width: 56.25rem;
-    /* flexアイテムの既定値min-width:autoだと、中身の最小幅（表など）が
-       画面幅を超えたときに縮めず、左右のpaddingが画面外へはみ出す */
     min-width: 0;
     background-color: #FFFFFF;
     padding: 1.875rem;

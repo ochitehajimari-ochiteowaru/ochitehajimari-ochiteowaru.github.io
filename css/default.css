@@ -215,6 +215,7 @@ a {
 #child1 {
     width: 100%;
     max-width: 56.25rem;
+    min-width: 0;
     background-color: #FFFFFF;
     padding: 1.875rem;
 }
